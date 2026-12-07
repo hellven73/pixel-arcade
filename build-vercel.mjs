@@ -1,3 +1,4 @@
+import './prepare-archive.mjs';
 import {applyPixelAI} from './pixelai-build.mjs';
 import {readFile,writeFile,mkdir,rm,readdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
